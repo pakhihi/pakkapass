@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.npm/
+.env
+.env.*
+!.env.example
+.amplify/
+amplify_outputs.json
+.secrets/
+*.log
+.DS_Store
+package-lock.json
